@@ -33,7 +33,7 @@ A Python-based robo-advisor that screens a set of North American equities, conve
 
 ## Repository Structure
 - `portfolio_optimization.ipynb` — Main robo-advisor pipeline, backtests, plots, and validation checks.
-- `tickers.csv` — Input ticker universe.
+- `Tickers.csv` — Input ticker universe.
 - `requirements.txt` — Python dependencies.
 
 ## How to Run
