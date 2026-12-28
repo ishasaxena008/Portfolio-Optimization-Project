@@ -1,0 +1,7 @@
+PyPortfolioOpt
+pandas
+numpy
+numpy_financial
+yfinance
+matplotlib
+jupyter
