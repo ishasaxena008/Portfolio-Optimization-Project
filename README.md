@@ -42,3 +42,13 @@ git clone [https://github.com/ishasaxena008/Portfolio-Optimization-Project.git](
 cd Portfolio-Optimization-Project
 pip install -r requirements.txt
 jupyter notebook portfolio_optimization.ipynb
+```
+
+## Meet the Team
+
+- Isha Saxena
+- Ella Yan
+- Zac Vinizki
+- Vicky Chen
+
+Developed as a team project for CFM 101 (Computing & Financial Management) at the University of Waterloo. 
